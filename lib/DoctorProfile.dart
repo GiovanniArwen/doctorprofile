@@ -1,5 +1,3 @@
-import 'dart:ffi';
-
 import 'package:doctorprofile/colors.dart';
 import 'package:flutter/material.dart';
 
